@@ -1,0 +1,98 @@
+[
+  {
+    "id": "task-001",
+    "title": "Login API endpoint'ini geliştir",
+    "description": "Kullanıcı girişi için backend endpoint'i yazılacak",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "musa",
+    "project": "TaskFlow Backend",
+    "dueDate": "2026-12-05",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "task-002",
+    "title": "Veritabanı şemasını tasarla",
+    "description": "Görev ve kullanıcı tabloları için şema hazırlanacak",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": "ayse",
+    "project": "TaskFlow Backend",
+    "dueDate": "2026-12-03",
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "task-003",
+    "title": "Görev listeleme sayfası",
+    "description": "Frontend tarafında görev listesi ekranı",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "eylem",
+    "project": "TaskFlow Frontend",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-03T09:00:00.000Z",
+    "updatedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "task-004",
+    "title": "Backend logger middleware",
+    "description": "Tüm istekleri loglayan middleware yazılacak",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "project": "TaskFlow Backend",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-04T09:00:00.000Z",
+    "updatedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "task-005",
+    "title": "Postman test koleksiyonu",
+    "description": "CRUD uç noktaları için Postman testleri hazırlanacak",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "eylem",
+    "project": "TaskFlow Backend",
+    "dueDate": "2026-12-18",
+    "createdAt": "2026-12-05T09:00:00.000Z",
+    "updatedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "task-006",
+    "title": "README dokümanını yaz",
+    "description": "Kurulum ve çalıştırma adımları",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "ayse",
+    "project": "TaskFlow Backend",
+    "dueDate": "2026-12-22",
+    "createdAt": "2026-12-06T09:00:00.000Z",
+    "updatedAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "task-007",
+    "title": "Mobil bildirim altyapısı",
+    "description": "Görev atandığında bildirim gönderimi araştırılacak",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "mehmet",
+    "project": "TaskFlow Mobile",
+    "dueDate": null,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "task-008",
+    "title": "Performans testleri",
+    "description": "API yanıt sürelerinin ölçülmesi",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "mehmet",
+    "project": "TaskFlow Backend",
+    "dueDate": "2026-12-10",
+    "createdAt": "2026-12-08T09:00:00.000Z",
+    "updatedAt": "2026-12-08T09:00:00.000Z"
+  }
+]

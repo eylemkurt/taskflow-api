@@ -1,0 +1,36 @@
+{
+  "name": "taskflow-api",
+  "version": "1.0.0",
+  "description": "TaskFlow - Görev ve Proje Yönetim Sistemi REST API (Node.js + Express)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node tests/api.test.js",
+    "seed": "node src/utils/seed.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "crud",
+    "middleware",
+    "taskflow"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "Eylem Kurt (https://github.com/eylemkurt)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eylemkurt/taskflow-api.git"
+  },
+  "homepage": "https://github.com/eylemkurt/taskflow-api#readme",
+  "bugs": {
+    "url": "https://github.com/eylemkurt/taskflow-api/issues"
+  }
+}
